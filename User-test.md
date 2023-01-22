@@ -26,6 +26,7 @@ Deze scenario's hebben we op post-its geschreven, zodat dit voor de tester ieder
 (Door Maika) - Test 4
 ![WhatsApp Image 2022-12-16 at 12 00 15 (2)](https://user-images.githubusercontent.com/112861144/208085930-e5668cef-a039-4a21-bb7c-464527270c82.jpeg)
 ### Conclusie
+De 2e taak: "Mijn kind heeft bulten gekregen, ik wil dit graag documenteren" is gelijk goed gegaan. Bij de eerste scenario: "Ik wil als moeder een nieuw item aan de checklist toevoegen, zodat ik weet welk allergeen ik moet geven vandaag en kan afvinken hebben we na de eerste test de user story herschreven zodat die wat beter te begrijpen was voor de volgende testers. Hierna ging het best goed en werd er op het plusje gedrukt. Bij de 3e scenario: "Ik wil de planning zien voor de hazelnoot allergie van vorige maand", ging het redelijk. De 3e tester geeft aan dat het misschien beter zou zijn om "agenda" te vervangen voor "overzicht". Ook zijn we hier tot de conclusie gekomen dat we de "allergeen"-button een betere naam moeten geven; bijvoorbeeld "Kies een allergeen". Ze zoeken voor de links en rechts button bij de agenda, dus die moeten we daar plaatsen. Ook is het beter als we de allergeen-button verplaatsen naar rechts boven de agenda. De button heeft daar namelijk invloed op in plaats van de checklist.
 
 ## Issues
-Bekijk de issues op ✨[deze](https://github.com/Maaike0904/Maaike-Nazneen---Vini-Mini-agenda/issues)✨  pagina.
+Bekijk de nieuwe issues op ✨[deze](https://github.com/Maaike0904/Maaike-Nazneen---Vini-Mini-agenda/issues)✨  pagina.
